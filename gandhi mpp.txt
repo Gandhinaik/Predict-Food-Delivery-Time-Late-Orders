@@ -2,7 +2,3 @@ streamlit
 pandas
 scikit-learn
 joblib
-from importlib.metadata import version
-
-for package in ["scikit-learn", "joblib", "pandas"]:
-    print(f"{package}=={version(package)}")
